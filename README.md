@@ -52,7 +52,7 @@ including orders with missing photos.
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TB
     C[Client's phone] --> A[Next.js app<br/>on Vercel]
     O[Operator] --> A
     A <--> S[(Supabase<br/>Postgres and private storage)]
